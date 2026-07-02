@@ -1,0 +1,2041 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jithin Robert | Product Design Portfolio</title>
+    <meta
+      name="description"
+      content="Product design portfolio for Jithin Robert with selected work, product concepts, case studies, redesign studies, skills, experience, and contact information."
+    >
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+    <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+    <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2317201b'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-size='20' font-family='Arial' font-weight='700' fill='white'%3EJR%3C/text%3E%3C/svg%3E">
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #17201b;
+        --muted: #59645e;
+        --paper: #f7f4ec;
+        --panel: rgba(255, 255, 255, 0.82);
+        --line: #d9d3c5;
+        --green: #2f6f5e;
+        --teal: #1a8a9b;
+        --red: #c94f3d;
+        --gold: #d8a03a;
+        --blue: #315f9a;
+        --shadow: 0 24px 70px rgba(23, 32, 27, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background:
+          linear-gradient(90deg, rgba(23, 32, 27, 0.05) 1px, transparent 1px),
+          linear-gradient(180deg, rgba(23, 32, 27, 0.04) 1px, transparent 1px),
+          var(--paper);
+        background-size: 48px 48px;
+        overflow-x: hidden;
+      }
+
+      body::before {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        content: "";
+        background:
+          radial-gradient(circle at 15% 18%, rgba(47, 111, 94, 0.1), transparent 26%),
+          radial-gradient(circle at 82% 12%, rgba(26, 138, 155, 0.08), transparent 22%),
+          radial-gradient(circle at 78% 72%, rgba(216, 160, 58, 0.07), transparent 20%);
+        animation: ambientShift 18s ease-in-out infinite alternate;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      h1, h2, h3, p {
+        margin-top: 0;
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        min-height: 72px;
+        padding: 14px clamp(18px, 4vw, 56px);
+        background: rgba(247, 244, 236, 0.9);
+        border-bottom: 1px solid rgba(23, 32, 27, 0.1);
+        backdrop-filter: blur(18px);
+        transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+      }
+
+      .site-header.is-scrolled {
+        box-shadow: 0 18px 42px rgba(23, 32, 27, 0.08);
+        background: rgba(247, 244, 236, 0.94);
+      }
+
+      .brand,
+      .nav-links {
+        display: flex;
+        align-items: center;
+      }
+
+      .brand {
+        gap: 10px;
+        font-weight: 800;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 38px;
+        height: 38px;
+        place-items: center;
+        color: #fff;
+        background: var(--ink);
+        border-radius: 8px;
+        font-size: 0.8rem;
+        animation: markFloat 5s ease-in-out infinite;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px 22px;
+        color: var(--muted);
+        font-size: 0.92rem;
+        font-weight: 650;
+      }
+
+      .nav-links a {
+        position: relative;
+        transition: color 0.25s ease, transform 0.25s ease;
+      }
+
+      .nav-links a::after {
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        width: 100%;
+        height: 2px;
+        content: "";
+        border-radius: 999px;
+        background: var(--green);
+        transform: scaleX(0.3);
+        transform-origin: left center;
+        opacity: 0;
+        transition: transform 0.25s ease, opacity 0.25s ease;
+      }
+
+      .nav-links a:hover,
+      .nav-links a.is-active {
+        color: var(--ink);
+        transform: translateY(-1px);
+      }
+
+      .nav-links a:hover::after,
+      .nav-links a.is-active::after {
+        transform: scaleX(1);
+        opacity: 1;
+      }
+
+      .hero-section,
+      .section,
+      .site-footer {
+        padding-left: clamp(18px, 5vw, 72px);
+        padding-right: clamp(18px, 5vw, 72px);
+      }
+
+      .hero-section {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(320px, 0.82fr);
+        gap: clamp(28px, 6vw, 72px);
+        align-items: center;
+        min-height: calc(100vh - 72px);
+        padding-top: clamp(56px, 8vw, 104px);
+        padding-bottom: 46px;
+      }
+
+      .hero-content {
+        max-width: 920px;
+      }
+
+      .hero-content > * {
+        opacity: 0;
+        transform: translateY(28px);
+        animation: riseIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      .hero-content .eyebrow { animation-delay: 0.05s; }
+      .hero-content h1 { animation-delay: 0.14s; }
+      .hero-content .hero-copy { animation-delay: 0.23s; }
+      .hero-content .hero-actions { animation-delay: 0.32s; }
+
+      .eyebrow,
+      .tag,
+      .label {
+        margin: 0 0 14px;
+        color: var(--green);
+        font-size: 0.74rem;
+        font-weight: 850;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: 980px;
+        margin-bottom: 24px;
+        font-size: clamp(2.9rem, 5.8vw, 6rem);
+        line-height: 0.94;
+      }
+
+      h2 {
+        margin-bottom: 16px;
+        font-size: clamp(2rem, 4vw, 3.4rem);
+        line-height: 1;
+      }
+
+      h3 {
+        margin-bottom: 10px;
+        font-size: 1.2rem;
+      }
+
+      .hero-copy,
+      .section-heading p,
+      .project-copy p,
+      .case-copy p,
+      .concept-card p,
+      .comparison-grid p,
+      .wireframe-card p,
+      .study-card p,
+      .skills-grid p,
+      .timeline p {
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+          transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        transition-delay: calc(var(--reveal-index, 0) * 70ms);
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .hero-copy {
+        max-width: 720px;
+        font-size: clamp(1.04rem, 1.7vw, 1.3rem);
+      }
+
+      .hero-actions,
+      .case-points,
+      .contact-card {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 13px 20px;
+        border: 1px solid var(--ink);
+        border-radius: 8px;
+        font-weight: 800;
+        transition: transform 0.28s ease, box-shadow 0.28s ease, background 0.28s ease, color 0.28s ease;
+      }
+
+      .button.primary {
+        color: #fff;
+        background: var(--ink);
+      }
+
+      .button.secondary {
+        background: rgba(255, 255, 255, 0.5);
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 16px 30px rgba(23, 32, 27, 0.12);
+      }
+
+      .hero-lab,
+      .project-card,
+      .concept-card,
+      .comparison-grid article,
+      .case-mockup,
+      .wireframe-card,
+      .study-card,
+      .skills-grid > div,
+      .contact-card,
+      .timeline li,
+      .flow-card,
+      .source-grid a {
+        background: var(--panel);
+        border: 1px solid rgba(23, 32, 27, 0.12);
+        box-shadow: var(--shadow);
+      }
+
+      .hero-lab,
+      .project-card,
+      .concept-card,
+      .comparison-grid article,
+      .case-mockup,
+      .wireframe-card,
+      .study-card,
+      .skills-grid > div,
+      .contact-card,
+      .timeline li,
+      .flow-card,
+      .source-grid a {
+        border-radius: 10px;
+        transition: transform 0.32s ease, box-shadow 0.32s ease, border-color 0.32s ease, background 0.32s ease;
+      }
+
+      .hero-lab {
+        overflow: hidden;
+        animation: floatPanel 7s ease-in-out infinite;
+      }
+
+      .hero-lab:hover,
+      .project-card:hover,
+      .concept-card:hover,
+      .comparison-grid article:hover,
+      .wireframe-card:hover,
+      .study-card:hover,
+      .skills-grid > div:hover,
+      .timeline li:hover,
+      .flow-card:hover,
+      .source-grid a:hover,
+      .contact-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 28px 56px rgba(23, 32, 27, 0.14);
+        border-color: rgba(23, 32, 27, 0.18);
+      }
+
+      .lab-topbar {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 46px;
+        padding: 0 16px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .lab-topbar span {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--red);
+      }
+
+      .lab-topbar span:nth-child(2) {
+        background: var(--gold);
+      }
+
+      .lab-topbar span:nth-child(3) {
+        background: var(--green);
+      }
+
+      .lab-topbar strong {
+        margin-left: 8px;
+        font-size: 0.86rem;
+      }
+
+      .lab-grid {
+        display: grid;
+        grid-template-columns: 1fr 0.84fr;
+        gap: 14px;
+        padding: 16px;
+      }
+
+      .signal-card,
+      .journey-map,
+      .phone-mock {
+        min-height: 152px;
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+      }
+
+      .signal-card strong {
+        display: block;
+        margin: 8px 0;
+        font-size: 2.4rem;
+        animation: pulseNumber 4s ease-in-out infinite;
+      }
+
+      .signal-card small,
+      .concept-card small {
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      .journey-map {
+        display: grid;
+        gap: 10px;
+        align-content: center;
+      }
+
+      .journey-node {
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--muted);
+        text-align: center;
+        font-size: 0.92rem;
+      }
+
+      .journey-node.active {
+        background: var(--green);
+        border-color: var(--green);
+        color: #fff;
+        box-shadow: 0 10px 24px rgba(47, 111, 94, 0.22);
+      }
+
+      .phone-mock {
+        display: grid;
+        place-items: center;
+      }
+
+      .phone-screen {
+        position: relative;
+        width: 124px;
+        height: 228px;
+        padding: 16px 12px;
+        border-radius: 22px;
+        background: linear-gradient(180deg, #1a2520, #31413a);
+        animation: phoneTilt 6s ease-in-out infinite;
+      }
+
+      .scan-line,
+      .app-card,
+      .app-actions span {
+        display: block;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.85);
+      }
+
+      .scan-line {
+        width: 54px;
+        height: 6px;
+        margin: 0 auto 14px;
+        animation: scanPulse 2.8s ease-in-out infinite;
+      }
+
+      .app-card {
+        height: 56px;
+        margin-bottom: 10px;
+      }
+
+      .app-card.short {
+        height: 38px;
+      }
+
+      .app-actions {
+        margin-top: 12px;
+      }
+
+      .app-actions span {
+        width: 100%;
+        height: 10px;
+      }
+
+      .section {
+        padding-top: 78px;
+        padding-bottom: 28px;
+      }
+
+      .section-heading {
+        max-width: 860px;
+        margin-bottom: 26px;
+      }
+
+      .flow-grid,
+      .work-grid,
+      .concept-grid,
+      .comparison-grid,
+      .wireframe-grid,
+      .study-grid,
+      .skills-grid,
+      .source-grid {
+        display: grid;
+        gap: 16px;
+      }
+
+      .flow-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      }
+
+      .flow-card {
+        padding: 18px;
+      }
+
+      .flow-card span {
+        display: inline-block;
+        margin-bottom: 10px;
+        color: var(--green);
+        font-size: 0.82rem;
+        font-weight: 800;
+      }
+
+      .flow-card strong {
+        display: block;
+        margin-bottom: 6px;
+      }
+
+      .flow-card small {
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      .intro-strip {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .intro-strip > div {
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.45);
+      }
+
+      .intro-strip strong {
+        display: block;
+        margin-bottom: 8px;
+      }
+
+      .intro-strip span {
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .work-grid,
+      .concept-grid,
+      .comparison-grid,
+      .wireframe-grid,
+      .study-grid,
+      .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .project-card,
+      .concept-card,
+      .comparison-grid article,
+      .wireframe-card,
+      .study-card,
+      .skills-grid > div {
+        overflow: hidden;
+      }
+
+      .project-card.featured {
+        grid-column: 1 / -1;
+      }
+
+      .project-card,
+      .case-study {
+        display: grid;
+        gap: 18px;
+      }
+
+      .project-card {
+        grid-template-columns: minmax(220px, 0.9fr) minmax(0, 1fr);
+      }
+
+      .project-visual,
+      .case-mockup,
+      .wireframe-browser,
+      .study-visual {
+        position: relative;
+        min-height: 220px;
+        padding: 18px;
+        border-right: 1px solid var(--line);
+        background: linear-gradient(180deg, rgba(47, 111, 94, 0.08), rgba(26, 138, 155, 0.05));
+      }
+
+      .featured .project-visual {
+        min-height: 260px;
+      }
+
+      .project-media {
+        overflow: hidden;
+        padding: 0;
+      }
+
+      .project-media img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .vyu-pair {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        height: 100%;
+        padding: 14px;
+      }
+
+      .vyu-pair img {
+        width: 100%;
+        height: 100%;
+        min-height: 240px;
+        border: 1px solid rgba(23, 32, 27, 0.12);
+        border-radius: 10px;
+        object-fit: cover;
+        background: #fff;
+      }
+
+      .project-copy,
+      .case-copy {
+        padding: 20px 22px 22px;
+      }
+
+      .dashboard-shell,
+      .booking-widget,
+      .course-list,
+      .scan-card,
+      .finance-form,
+      .quote-panel,
+      .selector-list,
+      .care-card,
+      .wallet-card,
+      .pipeline-board,
+      .study-main,
+      .form-wireframe,
+      .triage-panel,
+      .wire-layout,
+      .detail-lines {
+        border: 1px solid rgba(23, 32, 27, 0.12);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.9);
+      }
+
+      .dashboard-shell {
+        display: grid;
+        grid-template-columns: 72px 1fr;
+        gap: 12px;
+        height: 100%;
+      }
+
+      .dashboard-shell aside,
+      .dashboard-shell section,
+      .vehicle-card,
+      .learning-phone,
+      .package-box,
+      .car-line,
+      .blueprint,
+      .parts-grid,
+      .risk-meter,
+      .map-pane,
+      .tablet-frame,
+      .phone-frame,
+      .verify-phone,
+      .signal-board,
+      .approval-rail,
+      .appointment-slots,
+      .lesson-card,
+      .progress-bars,
+      .shop-search,
+      .shop-results,
+      .trust-strip,
+      .listing-grid,
+      .price-panel,
+      .player-shell,
+      .lesson-path,
+      .mastery-panel {
+        border: 1px solid rgba(23, 32, 27, 0.12);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.88);
+      }
+
+      .dashboard-shell aside {
+        background: rgba(23, 32, 27, 0.8);
+      }
+
+      .dashboard-shell section {
+        padding: 16px;
+      }
+
+      .dashboard-shell section span,
+      .chart-row i,
+      .course-list span,
+      .selector-list span,
+      .patient-flow span,
+      .pipeline-board span,
+      .study-tabs span,
+      .analytics-row span,
+      .progress-bars span,
+      .phone-frame span,
+      .listing-grid i,
+      .shop-results i,
+      .trust-strip span,
+      .lesson-path i,
+      .appointment-slots i,
+      .approval-rail i,
+      .signal-board i {
+        display: block;
+        border-radius: 999px;
+        background: rgba(47, 111, 94, 0.18);
+      }
+
+      .dashboard-shell section span {
+        height: 16px;
+        margin-bottom: 10px;
+      }
+
+      .chart-row {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .chart-row i {
+        height: 90px;
+      }
+
+      .booking-widget {
+        display: grid;
+        gap: 10px;
+        padding: 16px;
+        margin-bottom: 14px;
+      }
+
+      .booking-widget span,
+      .booking-widget button {
+        display: block;
+        min-height: 40px;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+        font: inherit;
+      }
+
+      .vehicle-card,
+      .learning-phone,
+      .package-box,
+      .car-line,
+      .blueprint,
+      .parts-grid,
+      .wallet-card,
+      .map-pane {
+        min-height: 118px;
+      }
+
+      .course-list,
+      .selector-list,
+      .pipeline-board,
+      .study-tabs,
+      .analytics-row,
+      .progress-bars,
+      .trust-strip,
+      .lesson-path,
+      .appointment-slots,
+      .approval-rail,
+      .signal-board {
+        display: grid;
+        gap: 10px;
+      }
+
+      .course-list,
+      .selector-list {
+        margin-bottom: 14px;
+        padding: 16px;
+      }
+
+      .course-list span,
+      .selector-list span {
+        height: 14px;
+      }
+
+      .learning-phone,
+      .phone-frame,
+      .verify-phone {
+        width: 120px;
+        min-height: 190px;
+        padding: 14px;
+      }
+
+      .security-visual,
+      .health-visual,
+      .fintech-visual {
+        display: grid;
+        gap: 14px;
+      }
+
+      .scan-card,
+      .care-card,
+      .wallet-card,
+      .quote-panel,
+      .finance-form,
+      .blueprint {
+        padding: 16px;
+      }
+
+      .risk-meter {
+        min-height: 36px;
+        padding: 8px;
+      }
+
+      .risk-meter span {
+        display: block;
+        width: 68%;
+        height: 100%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--gold), var(--red));
+      }
+
+      .pipeline-board {
+        min-height: 160px;
+        padding: 16px;
+      }
+
+      .pipeline-board span {
+        height: 34px;
+      }
+
+      .concept-card,
+      .comparison-grid article,
+      .wireframe-card,
+      .study-card,
+      .skills-grid > div,
+      .source-grid a {
+        padding: 22px;
+      }
+
+      .concept-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 16px;
+        border-radius: 12px;
+        background: rgba(47, 111, 94, 0.1);
+        border: 1px solid rgba(23, 32, 27, 0.1);
+      }
+
+      .comparison-grid h4 {
+        margin: 16px 0 8px;
+        font-size: 0.98rem;
+      }
+
+      .case-study {
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.86fr);
+        margin-bottom: 18px;
+      }
+
+      .case-study.reverse {
+        grid-template-columns: minmax(280px, 0.86fr) minmax(0, 1fr);
+      }
+
+      .case-study.reverse .case-copy {
+        order: 2;
+      }
+
+      .case-study.reverse .case-mockup {
+        order: 1;
+      }
+
+      .case-points span {
+        padding: 8px 12px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.7);
+        font-size: 0.86rem;
+        color: var(--muted);
+      }
+
+      .study-main,
+      .form-wireframe,
+      .triage-panel,
+      .price-panel,
+      .mastery-panel {
+        padding: 16px;
+      }
+
+      .study-tabs {
+        grid-template-columns: repeat(3, 1fr);
+        margin-bottom: 12px;
+      }
+
+      .study-tabs span,
+      .analytics-row span,
+      .phone-frame span,
+      .approval-rail i,
+      .signal-board i,
+      .appointment-slots i {
+        height: 14px;
+      }
+
+      .calendar-grid,
+      .fleet-strip,
+      .listing-grid,
+      .shop-results,
+      .lesson-path {
+        display: grid;
+        gap: 10px;
+      }
+
+      .calendar-grid {
+        grid-template-columns: repeat(4, 1fr);
+        margin-bottom: 12px;
+      }
+
+      .calendar-grid i,
+      .fleet-strip i,
+      .listing-grid i,
+      .shop-results i,
+      .lesson-path i {
+        display: block;
+        min-height: 44px;
+        border-radius: 8px;
+        background: rgba(47, 111, 94, 0.14);
+      }
+
+      .analytics-row {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .map-pane {
+        margin-bottom: 12px;
+      }
+
+      .filter-stack {
+        display: grid;
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+
+      .filter-stack span,
+      .filter-stack button {
+        display: block;
+        min-height: 40px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.9);
+      }
+
+      .fleet-strip {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .tablet-frame {
+        min-height: 184px;
+        padding: 14px;
+      }
+
+      .lesson-card {
+        min-height: 54px;
+        margin-bottom: 10px;
+      }
+
+      .lesson-card.small {
+        min-height: 40px;
+      }
+
+      .progress-bars span {
+        height: 12px;
+      }
+
+      .education-study,
+      .verification-study,
+      .health-study,
+      .finance-study {
+        display: grid;
+        gap: 14px;
+      }
+
+      .verify-phone strong {
+        display: block;
+        margin: 18px 0;
+      }
+
+      .signal-board {
+        grid-template-columns: repeat(2, 1fr);
+        min-height: 126px;
+        padding: 14px;
+      }
+
+      .form-wireframe span {
+        display: block;
+        height: 42px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        background: rgba(47, 111, 94, 0.12);
+      }
+
+      .form-wireframe button {
+        display: block;
+        width: 100%;
+        min-height: 42px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+      }
+
+      .approval-rail {
+        grid-template-columns: repeat(4, 1fr);
+        padding: 12px;
+      }
+
+      .approval-rail i.done {
+        background: rgba(47, 111, 94, 0.4);
+      }
+
+      .triage-panel strong {
+        display: block;
+        height: 18px;
+        margin-bottom: 14px;
+        border-radius: 999px;
+        background: rgba(47, 111, 94, 0.18);
+      }
+
+      .triage-panel span {
+        display: block;
+        height: 38px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        background: rgba(47, 111, 94, 0.12);
+      }
+
+      .appointment-slots {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 14px;
+      }
+
+      .wireframe-browser {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+      }
+
+      .wireframe-browser > span {
+        display: block;
+        height: 34px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .wire-layout {
+        display: grid;
+        gap: 10px;
+        padding: 16px;
+      }
+
+      .wire-layout i {
+        display: block;
+        min-height: 22px;
+        border-radius: 6px;
+        background: rgba(47, 111, 94, 0.16);
+      }
+
+      .split-layout {
+        grid-template-columns: 1.1fr 1fr;
+      }
+
+      .checkout-layout,
+      .portal-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-layout {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .study-grid {
+        align-items: stretch;
+      }
+
+      .study-card .tag {
+        margin-bottom: 10px;
+      }
+
+      .source-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .source-grid a {
+        line-height: 1.55;
+      }
+
+      .skills-grid > div h3,
+      .timeline h3 {
+        margin-bottom: 8px;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 16px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .timeline li {
+        padding: 22px;
+      }
+
+      .timeline span {
+        display: inline-block;
+        margin-bottom: 8px;
+        color: var(--green);
+        font-size: 0.8rem;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      .contact-section {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr);
+        gap: 18px;
+        align-items: start;
+      }
+
+      .contact-card {
+        padding: 22px;
+        color: var(--muted);
+      }
+
+      .contact-card a,
+      .contact-card span {
+        display: block;
+        width: 100%;
+      }
+
+      .site-footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      @keyframes riseIn {
+        from {
+          opacity: 0;
+          transform: translateY(28px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes floatPanel {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-6px);
+        }
+      }
+
+      @keyframes markFloat {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-3px);
+        }
+      }
+
+      @keyframes phoneTilt {
+        0%, 100% {
+          transform: rotate(-2deg) translateY(0);
+        }
+        50% {
+          transform: rotate(2deg) translateY(-4px);
+        }
+      }
+
+      @keyframes scanPulse {
+        0%, 100% {
+          opacity: 0.55;
+          transform: scaleX(0.92);
+        }
+        50% {
+          opacity: 1;
+          transform: scaleX(1);
+        }
+      }
+
+      @keyframes pulseNumber {
+        0%, 100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.03);
+        }
+      }
+
+      @keyframes ambientShift {
+        from {
+          transform: translate3d(0, 0, 0);
+        }
+        to {
+          transform: translate3d(0, -10px, 0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+
+        .reveal,
+        .hero-content > * {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+
+      @media (max-width: 980px) {
+        .hero-section,
+        .project-card,
+        .case-study,
+        .case-study.reverse,
+        .contact-section {
+          grid-template-columns: 1fr;
+        }
+
+        .case-study.reverse .case-copy,
+        .case-study.reverse .case-mockup {
+          order: initial;
+        }
+
+        .project-visual,
+        .case-mockup {
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+
+        .intro-strip,
+        .work-grid,
+        .concept-grid,
+        .comparison-grid,
+        .wireframe-grid,
+        .study-grid,
+        .skills-grid,
+        .source-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .site-header {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .hero-section {
+          min-height: auto;
+          padding-top: 40px;
+        }
+
+        .lab-grid {
+          grid-template-columns: 1fr;
+        }
+
+        h1 {
+          line-height: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Jithin Robert home">
+        <span class="brand-mark">JR</span>
+        <span>Jithin Robert</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#overview">Overview</a>
+        <a href="#work">Work</a>
+        <a href="#product-lab">Product Lab</a>
+        <a href="#comparisons">Comparisons</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#wireframes">Wireframes</a>
+        <a href="#redesign-studies">Redesigns</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-content">
+          <p class="eyebrow">Product Designer / UX Strategy / Requirements Analysis</p>
+          <h1>Designing product systems that turn business ideas into usable digital experiences.</h1>
+          <p class="hero-copy">
+            I turn complex product ideas into clear, high-quality design work and
+            strong presentations that are easy to understand. This portfolio shows
+            real work, concept studies, case studies, redesign thinking, and the
+            way I structure product decisions.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#case-studies">View case studies</a>
+            <a class="button secondary" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <div class="hero-lab" aria-label="Portfolio interface mockup">
+          <div class="lab-topbar">
+            <span></span>
+            <span></span>
+            <span></span>
+            <strong>Product Design Lab</strong>
+          </div>
+          <div class="lab-grid">
+            <article class="signal-card">
+              <span class="label">Experience</span>
+              <strong>16</strong>
+              <small>Years across product strategy, UX planning, requirements, delivery, and digital product work.</small>
+            </article>
+            <article class="signal-card">
+              <span class="label">Scope</span>
+              <strong>17+</strong>
+              <small>Projects and concept studies across SaaS, apps, portals, marketplaces, and service businesses.</small>
+            </article>
+            <article class="journey-map">
+              <div class="journey-node active">Understand</div>
+              <div class="journey-node">Structure</div>
+              <div class="journey-node">Simplify</div>
+              <div class="journey-node">Deliver</div>
+            </article>
+            <article class="phone-mock">
+              <div class="phone-screen">
+                <span class="scan-line"></span>
+                <div class="app-card"></div>
+                <div class="app-card short"></div>
+                <div class="app-actions">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="overview" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Overview</p>
+          <h2>A simple way to read this portfolio.</h2>
+          <p>Each section answers a clear question: what I worked on, how I think, how I solve problems, and how I support product delivery.</p>
+        </div>
+        <div class="flow-grid">
+          <article class="flow-card">
+            <span>01</span>
+            <strong>Selected work</strong>
+            <small>Real projects and product categories.</small>
+          </article>
+          <article class="flow-card">
+            <span>02</span>
+            <strong>Product lab</strong>
+            <small>Additional ideas that show range and structure.</small>
+          </article>
+          <article class="flow-card">
+            <span>03</span>
+            <strong>Case studies</strong>
+            <small>How I approach product problems step by step.</small>
+          </article>
+          <article class="flow-card">
+            <span>04</span>
+            <strong>Redesign studies</strong>
+            <small>How I evaluate existing products and improve them.</small>
+          </article>
+          <article class="flow-card">
+            <span>05</span>
+            <strong>Skills and experience</strong>
+            <small>What I bring to product teams and delivery.</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="section intro-strip" aria-label="Highlights">
+        <div>
+          <strong>16 years</strong>
+          <span>Digital product, UX planning, requirements analysis, client coordination, and delivery support.</span>
+        </div>
+        <div>
+          <strong>Product range</strong>
+          <span>SaaS dashboards, marketplaces, education portals, mobile apps, finance, health care, and service businesses.</span>
+        </div>
+        <div>
+          <strong>Approach</strong>
+          <span>Research, flows, wireframes, polished UI thinking, clear presentation, and developer-ready handoff.</span>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects that show product thinking, not only screens.</h2>
+          <p>These projects show the types of business problems I work on and how I organize digital products into usable flows.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="project-card featured">
+            <div class="project-visual project-media">
+              <img src="assets/mockups/saas-dashboard.png" alt="SaaS dashboard mockup showing content calendar, analytics, approvals, and workflow">
+            </div>
+            <div class="project-copy">
+              <span class="tag">B2B SaaS</span>
+              <h3>Xyopst Social</h3>
+              <p>Social media management platform covering planning, post scheduling, preview, approval, publishing, analytics, and account management.</p>
+              <ul>
+                <li>Mapped user journeys for campaign creation, channel selection, preview, and publishing.</li>
+                <li>Reorganized dashboard widgets and analytics sections for easier daily scanning.</li>
+                <li>Prepared design direction, implementation notes, and responsive guidance.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-media">
+              <img src="assets/mockups/marketplace-booking.png" alt="Marketplace booking mockup showing search filters, map, vehicle cards, and booking summary">
+            </div>
+            <div class="project-copy">
+              <span class="tag">Marketplace</span>
+              <h3>WopeCar</h3>
+              <p>Peer-to-peer car rental experience for booking, fleet discovery, delivery, pickup, and owner listing flows.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-media">
+              <img src="assets/live-gifs/lakshya-live.gif" alt="Lakshya Kerala live site visual based on the real website content">
+            </div>
+            <div class="project-copy">
+              <span class="tag">EdTech ecosystem</span>
+              <h3>Lakshya Kerala</h3>
+              <p>Website, student portal, app experience, course discovery, publication shop, and learning access for exam preparation.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-media">
+              <img src="assets/live/ennoventure.png" alt="Ennoventure live visual based on the real website">
+            </div>
+            <div class="project-copy">
+              <span class="tag">Outsourced product work</span>
+              <h3>Ennoventure / Vyu</h3>
+              <p>Requirements and UI support around authentication scans, brand protection, enterprise workflows, and mobile verification.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual auto-visual">
+              <div class="finance-form"></div>
+              <div class="car-line"></div>
+            </div>
+            <div class="project-copy">
+              <span class="tag">Auto finance</span>
+              <h3>Stuttgart Auto Exchange</h3>
+              <p>Dealership and finance lead experience focused on application clarity, trust, and conversion.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-media">
+              <img src="assets/live-gifs/infinity-built-live.gif" alt="Infinity Built live visual based on the real website">
+            </div>
+            <div class="project-copy">
+              <span class="tag">Construction tech</span>
+              <h3>Infinity Built</h3>
+              <p>Construction and restoration web experience with service hierarchy, credibility signals, lead capture, and project storytelling.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-media">
+              <div class="vyu-pair">
+                <img src="assets/vyu/vyu-scan.webp" alt="Vyu app screen showing effortless product scanning">
+                <img src="assets/vyu/vyu-verify.webp" alt="Vyu app screen showing genuine product verification result">
+              </div>
+            </div>
+            <div class="project-copy">
+              <span class="tag">Mobile verification app</span>
+              <h3>Vyu Enterprise</h3>
+              <p>Mobile product-verification experience focused on scan flow, authenticity confirmation, and simple user actions after a result is shown.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual health-visual">
+              <div class="care-card"></div>
+              <div class="patient-flow"><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-copy">
+              <span class="tag">Health care concept</span>
+              <h3>Clinic Access Portal</h3>
+              <p>Appointment discovery, intake forms, provider matching, test-result notices, and follow-up planning for patient-facing care teams.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual fintech-visual">
+              <div class="wallet-card"></div>
+              <div class="risk-meter"><span></span></div>
+            </div>
+            <div class="project-copy">
+              <span class="tag">Fintech concept</span>
+              <h3>Small Business Finance OS</h3>
+              <p>Cash-flow overview, invoice reminders, loan readiness, expense signals, and simple owner-focused financial decision support.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual crm-visual">
+              <div class="pipeline-board"><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-copy">
+              <span class="tag">CRM concept</span>
+              <h3>Local Services CRM</h3>
+              <p>Lead capture, quote stages, customer notes, follow-up reminders, service history, and conversion reporting for small service teams.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="product-lab" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Product Lab</p>
+          <h2>Additional product ideas that show range and structure.</h2>
+          <p>These concept studies show how I think across operations, health care, fintech, education, construction, marketing, commerce, and community products.</p>
+        </div>
+
+        <div class="concept-grid">
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Contractor Project Command Center</h3>
+            <p>Job pipeline, estimate status, site photos, materials, crew tasks, inspection notes, and customer approvals.</p>
+            <small>Key idea: one project timeline instead of scattered documents and phone updates.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Telehealth Triage Assistant</h3>
+            <p>Symptom capture, urgency routing, appointment recommendation, care notes, document upload, and follow-up reminders.</p>
+            <small>Key idea: plain-language intake that reduces anxiety and improves provider readiness.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Loan Application Tracker</h3>
+            <p>Prequalification, document checklist, credit-safe explanations, approval stages, and advisor messaging.</p>
+            <small>Key idea: show progress and missing items before users abandon the form.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Exam Prep Learning Planner</h3>
+            <p>Course paths, mock tests, weak-topic analysis, daily study targets, video lessons, and publication shopping.</p>
+            <small>Key idea: connect content, practice, and performance feedback in one student loop.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Campaign Strategy Builder</h3>
+            <p>Audience segments, offer planning, content calendar, approval workflow, channel preview, and campaign reporting.</p>
+            <small>Key idea: turn marketing strategy into visible tasks and measurable outcomes.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Rental Marketplace Owner Hub</h3>
+            <p>Listing quality score, calendar availability, payout view, delivery options, damage reports, and owner performance.</p>
+            <small>Key idea: treat suppliers as a second core user, not as an afterthought.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>After-Sales Service Portal</h3>
+            <p>Warranty lookup, repair booking, parts selection, quote approval, technician updates, and support history.</p>
+            <small>Key idea: combine service confidence with transparent status updates.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Executive SaaS Analytics Layer</h3>
+            <p>North-star metrics, anomaly alerts, account health, adoption trends, retention indicators, and exportable reports.</p>
+            <small>Key idea: reduce dashboards to decisions, risks, and next actions.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Community Learning Network</h3>
+            <p>Member profiles, discussion rooms, live events, mentor sessions, achievement badges, and moderation tools.</p>
+            <small>Key idea: support trust and participation before adding advanced features.</small>
+          </article>
+          <article class="concept-card">
+            <div class="concept-icon"></div>
+            <h3>Product Authentication Console</h3>
+            <p>Package scan logs, verification results, suspicious activity, partner access, region trends, and brand team reporting.</p>
+            <small>Key idea: bridge consumer scan simplicity with enterprise investigation needs.</small>
+          </article>
+        </div>
+      </section>
+
+      <section id="comparisons" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Comparisons</p>
+          <h2>How I evaluate products and find practical improvements.</h2>
+          <p>This section shows the kind of product thinking I bring into discovery and redesign work.</p>
+        </div>
+
+        <div class="comparison-grid">
+          <article>
+            <span class="tag">SaaS dashboards</span>
+            <h3>Common issue</h3>
+            <p>Dashboards often show too many charts without explaining priority, change, or required action.</p>
+            <h4>Improvement direction</h4>
+            <p>Group metrics by user decision: what changed, why it matters, and what to do next.</p>
+          </article>
+          <article>
+            <span class="tag">Marketplaces</span>
+            <h3>Common issue</h3>
+            <p>Search results often hide availability, fees, rules, pickup options, and trust details until late in the journey.</p>
+            <h4>Improvement direction</h4>
+            <p>Expose decision-critical information early and separate renter and owner journeys clearly.</p>
+          </article>
+          <article>
+            <span class="tag">Education portals</span>
+            <h3>Common issue</h3>
+            <p>Course sites sell content well but do not connect progress, weak topics, and next actions clearly.</p>
+            <h4>Improvement direction</h4>
+            <p>Create a student loop: learn, practice, review, improve, and return to the right lesson.</p>
+          </article>
+          <article>
+            <span class="tag">Finance forms</span>
+            <h3>Common issue</h3>
+            <p>Long applications create uncertainty around eligibility, documents, privacy, and next steps.</p>
+            <h4>Improvement direction</h4>
+            <p>Use progressive disclosure, save states, checklist visibility, and plain-language guidance.</p>
+          </article>
+          <article>
+            <span class="tag">Health care tools</span>
+            <h3>Common issue</h3>
+            <p>Patient portals often mirror internal administration instead of patient urgency and mental models.</p>
+            <h4>Improvement direction</h4>
+            <p>Prioritize appointment needs, preparation tasks, results, care instructions, and follow-up clarity.</p>
+          </article>
+          <article>
+            <span class="tag">Construction platforms</span>
+            <h3>Common issue</h3>
+            <p>Workflows spread across calls, PDFs, photos, estimates, invoices, and site updates.</p>
+            <h4>Improvement direction</h4>
+            <p>Anchor every project around one timeline with status, files, approvals, notes, and payment stages.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="case-studies" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Case Studies</p>
+          <h2>Case studies that show product judgment.</h2>
+          <p>These studies keep the same coverage as before, but the explanation is simpler and easier to understand quickly.</p>
+        </div>
+
+        <div class="case-study">
+          <div class="case-copy">
+            <span class="tag">Case Study 01</span>
+            <h3>SaaS scheduling and analytics dashboard</h3>
+            <p><strong>Problem:</strong> Users needed to plan content, preview posts, approve work, publish across channels, and understand performance without jumping between disconnected screens.</p>
+            <p><strong>Approach:</strong> I grouped the product around intent: plan, create, preview, approve, publish, and measure. The goal was clearer navigation, visible status, compact analytics, and fewer hidden steps.</p>
+            <div class="case-points">
+              <span>Information architecture</span>
+              <span>Campaign workflow</span>
+              <span>Responsive dashboard</span>
+              <span>Developer handoff</span>
+            </div>
+          </div>
+          <div class="case-mockup dashboard-study">
+            <div class="study-main">
+              <div class="study-tabs"><span></span><span></span><span></span></div>
+              <div class="calendar-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="analytics-row"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study reverse">
+          <div class="case-copy">
+            <span class="tag">Case Study 02</span>
+            <h3>Marketplace booking wizard</h3>
+            <p><strong>Problem:</strong> Car rental customers need fast confidence about available cars, pickup or delivery options, pricing, seat count, transmission, and booking completion.</p>
+            <p><strong>Approach:</strong> I simplified the experience into progressive steps: search constraints first, then vehicle comparison, then availability, then confirmation. Owner-side listing was treated as a separate journey.</p>
+            <div class="case-points">
+              <span>Search filters</span>
+              <span>Booking flow</span>
+              <span>Trust signals</span>
+              <span>Mobile first</span>
+            </div>
+          </div>
+          <div class="case-mockup booking-study">
+            <div class="map-pane"></div>
+            <div class="filter-stack"><span></span><span></span><span></span><button></button></div>
+            <div class="fleet-strip"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+
+        <div class="case-study">
+          <div class="case-copy">
+            <span class="tag">Case Study 03</span>
+            <h3>Education web, portal, and mobile app ecosystem</h3>
+            <p><strong>Problem:</strong> Students needed to discover courses, buy books, access classes, and continue learning through app and portal experiences.</p>
+            <p><strong>Approach:</strong> I separated public marketing needs from student tasks while keeping course discovery, credibility, shop items, login, and learning access connected through one clear structure.</p>
+            <div class="case-points">
+              <span>Course discovery</span>
+              <span>Student portal</span>
+              <span>App IA</span>
+              <span>Content strategy</span>
+            </div>
+          </div>
+          <div class="case-mockup education-study">
+            <div class="tablet-frame">
+              <div class="lesson-card"></div>
+              <div class="lesson-card small"></div>
+              <div class="progress-bars"><span></span><span></span><span></span></div>
+            </div>
+            <div class="phone-frame"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+
+        <div class="case-study reverse">
+          <div class="case-copy">
+            <span class="tag">Case Study 04</span>
+            <h3>Outsourced enterprise verification product</h3>
+            <p><strong>Problem:</strong> Brand protection flows must serve enterprise teams and field users while keeping authentication simple enough for one smartphone scan.</p>
+            <p><strong>Approach:</strong> My contribution focused on requirements interpretation and UI planning support. It is presented as outsourced product work with scope limited to planning and interface support.</p>
+            <div class="case-points">
+              <span>Scan flow</span>
+              <span>Enterprise signals</span>
+              <span>Requirement mapping</span>
+              <span>Confidentiality-aware</span>
+            </div>
+          </div>
+          <div class="case-mockup verification-study">
+            <div class="verify-phone"><strong>Authentic</strong></div>
+            <div class="signal-board"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+
+        <div class="case-study">
+          <div class="case-copy">
+            <span class="tag">Case Study 05</span>
+            <h3>Finance lead form redesign</h3>
+            <p><strong>Problem:</strong> Auto finance and fintech products lose users when forms feel risky, long, or unclear about approval criteria.</p>
+            <p><strong>Approach:</strong> I break the application into confidence-building steps: eligibility, context, income details, document checklist, consent, and review. The interface should always show progress and explain why each question matters.</p>
+            <div class="case-points">
+              <span>Progressive form</span>
+              <span>Trust language</span>
+              <span>Document checklist</span>
+              <span>Lead quality</span>
+            </div>
+          </div>
+          <div class="case-mockup finance-study">
+            <div class="form-wireframe">
+              <span></span><span></span><span></span><span></span>
+              <button></button>
+            </div>
+            <div class="approval-rail"><i class="done"></i><i class="done"></i><i></i><i></i></div>
+          </div>
+        </div>
+
+        <div class="case-study reverse">
+          <div class="case-copy">
+            <span class="tag">Case Study 06</span>
+            <h3>Health care intake and appointment flow</h3>
+            <p><strong>Problem:</strong> Health care users need quick access, but many portals start with administration instead of urgency, symptoms, availability, and preparation.</p>
+            <p><strong>Approach:</strong> The redesign uses a triage-first flow: reason for visit, urgency, provider type, location, time, preparation tasks, and follow-up reminders.</p>
+            <div class="case-points">
+              <span>Patient journey</span>
+              <span>Triage logic</span>
+              <span>Task clarity</span>
+              <span>Accessible copy</span>
+            </div>
+          </div>
+          <div class="case-mockup health-study">
+            <div class="triage-panel">
+              <strong></strong>
+              <span></span><span></span><span></span>
+            </div>
+            <div class="appointment-slots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="wireframes" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Wireframes</p>
+          <h2>Low-fidelity thinking before visual polish.</h2>
+          <p>These examples show how I clarify hierarchy, decision points, and feature priority before moving into final UI detail.</p>
+        </div>
+
+        <div class="wireframe-grid">
+          <article class="wireframe-card">
+            <div class="wireframe-browser">
+              <span></span>
+              <div class="wire-layout split-layout"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <h3>SaaS dashboard overview</h3>
+            <p>Status first, then actions, then analytics. Designed for repeated daily use.</p>
+          </article>
+          <article class="wireframe-card">
+            <div class="wireframe-browser">
+              <span></span>
+              <div class="wire-layout checkout-layout"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <h3>Marketplace booking</h3>
+            <p>Search filters, comparison cards, availability confidence, and clear final confirmation.</p>
+          </article>
+          <article class="wireframe-card">
+            <div class="wireframe-browser">
+              <span></span>
+              <div class="wire-layout portal-layout"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <h3>Student portal</h3>
+            <p>Course progress, next lesson, mock-test feedback, and learning actions in one view.</p>
+          </article>
+          <article class="wireframe-card">
+            <div class="wireframe-browser">
+              <span></span>
+              <div class="wire-layout mobile-layout"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <h3>Mobile scan flow</h3>
+            <p>Camera action, verification result, product detail, warning state, and support route.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="redesign-studies" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Redesign Studies</p>
+          <h2>How I would improve existing products through product thinking.</h2>
+          <p>These are simplified versions of the redesign studies, kept on the same page so everything can be reviewed in one place.</p>
+        </div>
+
+        <div class="study-grid">
+          <article class="study-card">
+            <span class="tag">01 / Uber</span>
+            <h3>Make subscription value and cancellation easier to understand.</h3>
+            <p><strong>Issue:</strong> Subscription prompts can feel high-pressure when billing timing, real savings, and cancellation steps are unclear.</p>
+            <p><strong>Direction:</strong> Show price, next billing date, savings, and a simple cancellation path before signup.</p>
+          </article>
+          <article class="study-card">
+            <span class="tag">02 / Airbnb</span>
+            <h3>Show total cost, rules, and checkout work earlier.</h3>
+            <p><strong>Issue:</strong> Users often discover fees, tasks, or rules too late in the booking flow.</p>
+            <p><strong>Direction:</strong> Treat total price, rules, and checkout expectations as comparison data from the start.</p>
+          </article>
+          <article class="study-card">
+            <span class="tag">03 / Spotify</span>
+            <h3>Give clearer control over shuffle, discovery, and sponsored recommendations.</h3>
+            <p><strong>Issue:</strong> Listening behavior can feel unclear when recommendations and repeats happen without explicit user control.</p>
+            <p><strong>Direction:</strong> Replace ambiguous controls with named listening modes and clearer recommendation settings.</p>
+          </article>
+          <article class="study-card">
+            <span class="tag">04 / Amazon</span>
+            <h3>Reduce sponsored-content fatigue and improve trust signals.</h3>
+            <p><strong>Issue:</strong> Dense sponsored placements and seller uncertainty can make shopping feel noisy and less trustworthy.</p>
+            <p><strong>Direction:</strong> Separate sponsored content more clearly and strengthen seller and return-confidence signals.</p>
+          </article>
+          <article class="study-card">
+            <span class="tag">05 / Duolingo</span>
+            <h3>Balance motivation systems with deeper learning progress.</h3>
+            <p><strong>Issue:</strong> Gamification can motivate, but some users want clearer mastery and less pressure.</p>
+            <p><strong>Direction:</strong> Add learning-depth signals, mistake recovery, and calmer motivation controls.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sources" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Research Signals</p>
+          <h2>Public sources used for the redesign studies.</h2>
+          <p>These links informed the problem framing. The redesign ideas are my own portfolio concepts.</p>
+        </div>
+
+        <div class="source-grid">
+          <a href="https://www.theverge.com/news/652673/uber-ftc-lawsuit-subscription-signup-billing-consent" target="_blank" rel="noreferrer">Uber One subscription and cancellation concerns</a>
+          <a href="https://www.theverge.com/news/652635/airbnb-full-price-stay-default" target="_blank" rel="noreferrer">Airbnb full price display update</a>
+          <a href="https://www.cntraveler.com/story/airbnb-addresses-hidden-fees" target="_blank" rel="noreferrer">Airbnb hidden fees and checkout transparency</a>
+          <a href="https://www.techradar.com/audio/spotify/is-spotify-finally-fixing-one-of-its-most-annoying-features-this-is-how-it-could-be-improving-its-shuffle-function" target="_blank" rel="noreferrer">Spotify shuffle feedback</a>
+          <a href="https://www.techradar.com/audio/spotify/loyal-spotify-users-are-angry-again-here-are-3-reasons-why-people-are-annoyed-with-sponsored-music-recommendations" target="_blank" rel="noreferrer">Spotify sponsored recommendation concerns</a>
+          <a href="https://www.the-sun.com/tech/10801554/amazon-prime-members-three-nightmare-app-problems/" target="_blank" rel="noreferrer">Amazon Prime app and ads complaints</a>
+          <a href="https://www.the-sun.com/tech/10710998/amazon-shoppers-app-changes-prime-video-ads/" target="_blank" rel="noreferrer">Amazon shopping experience complaints</a>
+          <a href="https://en.wikipedia.org/wiki/Duolingo" target="_blank" rel="noreferrer">Duolingo reception and criticism overview</a>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Skills that connect discovery, design, and delivery.</h2>
+        </div>
+        <div class="skills-grid">
+          <div>
+            <h3>Product Design and UX</h3>
+            <p>User-centered product design, user flow mapping, wireframing, dashboard layout, information architecture, usability review, SaaS product design, mobile app UX, and accessibility awareness.</p>
+          </div>
+          <div>
+            <h3>Requirements and Strategy</h3>
+            <p>Requirements gathering, functional analysis, product positioning, feature prioritization, MVP planning, content structure, conversion-focused thinking, stakeholder communication, and client coordination.</p>
+          </div>
+          <div>
+            <h3>Presentation and Communication</h3>
+            <p>Clear portfolio storytelling, structured case study writing, concept presentation, stakeholder explanation, visual hierarchy, and turning complex product thinking into simple decision-ready communication.</p>
+          </div>
+          <div>
+            <h3>Frontend and Tools</h3>
+            <p>Figma, HTML5, CSS3, Flexbox, CSS Grid, WordPress, responsive layouts, developer handoff, Agile collaboration, AI-assisted workflow support, and QA review.</p>
+          </div>
+          <div>
+            <h3>Product Operations</h3>
+            <p>Scope breakdown, acceptance criteria, sprint support, issue triage, design QA, release review, analytics interpretation, and cross-team delivery coordination.</p>
+          </div>
+          <div>
+            <h3>Market and Business Thinking</h3>
+            <p>Competitive analysis, customer journey mapping, service blueprinting, lead funnel analysis, onboarding improvement, and conversion path optimization.</p>
+          </div>
+          <div>
+            <h3>Industries and Product Types</h3>
+            <p>SaaS, education, marketplace, auto finance, construction, health care, fintech, ecommerce, service booking, community products, websites, portals, and mobile applications.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>16 years of practical product, UX, and delivery experience.</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span>Product design</span>
+            <h3>SaaS, dashboards, apps, portals</h3>
+            <p>Flows, information architecture, wireframes, analytics views, responsive UX, onboarding clarity, and developer handoff.</p>
+          </li>
+          <li>
+            <span>Business strategy</span>
+            <h3>Requirements, scope, conversion</h3>
+            <p>Discovery, competitor review, positioning, landing pages, content hierarchy, and feature planning.</p>
+          </li>
+          <li>
+            <span>Delivery</span>
+            <h3>Client and developer coordination</h3>
+            <p>Implementation notes, QA review, responsive checks, feedback management, and launch support.</p>
+          </li>
+          <li>
+            <span>Foundation</span>
+            <h3>BSc Computer Science, University of Kerala</h3>
+            <p>Technical grounding that supports practical design decisions and clearer collaboration with developers.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Looking for teams that need a designer who can understand the business, structure the product, and work closely with developers.</h2>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:robjithin@gmail.com">robjithin@gmail.com</a>
+          <a href="tel:+14166718362">416-671-8362</a>
+          <a href="https://www.linkedin.com/in/jithinrobert" target="_blank" rel="noreferrer">linkedin.com/in/jithinrobert</a>
+          <span>Stoney Creek, Ontario</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Jithin Robert</span>
+      <span>Product Design / UX / Requirements Analysis</span>
+    </footer>
+    <script>
+      const header = document.querySelector(".site-header");
+      const navLinks = document.querySelectorAll(".nav-links a");
+      const revealItems = document.querySelectorAll(
+        ".section-heading, .flow-card, .intro-strip > div, .project-card, .concept-card, .comparison-grid article, .case-study, .wireframe-card, .study-card, .skills-grid > div, .timeline li, .source-grid a, .contact-section > div, .contact-card"
+      );
+
+      window.addEventListener("scroll", () => {
+        header.classList.toggle("is-scrolled", window.scrollY > 16);
+      });
+
+      revealItems.forEach((item, index) => {
+        item.classList.add("reveal");
+        item.style.setProperty("--reveal-index", index % 8);
+      });
+
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              entry.target.classList.add("is-visible");
+              revealObserver.unobserve(entry.target);
+            });
+          },
+          { rootMargin: "0px 0px -10% 0px", threshold: 0.12 }
+        );
+
+        revealItems.forEach((item) => revealObserver.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add("is-visible"));
+      }
+
+      const sections = Array.from(navLinks)
+        .map((link) => link.getAttribute("href"))
+        .filter((href) => href && href.startsWith("#"))
+        .map((href) => document.querySelector(href))
+        .filter(Boolean);
+
+      const activateNav = () => {
+        let activeId = "";
+
+        sections.forEach((section) => {
+          if (section.getBoundingClientRect().top <= 140) {
+            activeId = `#${section.id}`;
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.toggle("is-active", link.getAttribute("href") === activeId);
+        });
+      };
+
+      activateNav();
+      window.addEventListener("scroll", activateNav, { passive: true });
+    </script>
+  </body>
+</html>
